@@ -1677,5 +1677,28 @@
     "release_version": null,
     "deploy_target": null,
     "s3_urls": "s3://qispace-sdk-artifacts/builds/libqeep/338/test-464"
+  },
+  {
+    "id": "46417088373",
+    "url": "https://github.com/quantropi/SDK_CICD_pipelines/actions/runs/46417088373",
+    "repo": "SDK_CICD_pipelines",
+    "repo_url": "https://github.com/quantropi/SDK_CICD_pipelines",
+    "workflow_name": "cicd_release_promote",
+    "workflow_id": 73625002,
+    "run_number": 142,
+    "head_sha": "570cf7f1f1aaadf3fd118ffa75250ca78c566a27",
+    "time": "2026-11-30T12:16:50Z",
+    "user": "quantropi-btank",
+    "branch": "release",
+    "status": "success",
+    "test_result": "",
+    "test_run_url": null,
+    "test_time": null,
+    "build_version": "4.0.0",
+    "package_version": null,
+    "isRelease": false,
+    "release_version": null,
+    "deploy_target": null,
+    "s3_urls": ""
   }
 ]
