@@ -67,6 +67,14 @@
             "build_workflow_id": null,
             "url": "https://github.com/quantropi/sdk_qa/actions/workflows/tqrnd.yml",
             "category": "qa"
+          },
+          {
+            "id": 435215266,
+            "file": "fips_package.yml",
+            "name": "fips_package_qa_test",
+            "build_workflow_id": null,
+            "url": "https://github.com/quantropi/sdk_qa/actions/workflows/fips_package.yml",
+            "category": "qa"
           }
         ]
       },
