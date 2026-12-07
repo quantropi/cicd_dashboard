@@ -1631,5 +1631,28 @@
     "release_version": null,
     "deploy_target": null,
     "s3_urls": "s3://qispace-sdk-release/FIPS/4.0.0/test-6"
+  },
+  {
+    "id": "47828878124",
+    "url": "https://github.com/quantropi/SDK_CICD_pipelines/actions/runs/47828878124",
+    "repo": "SDK_CICD_pipelines",
+    "repo_url": "https://github.com/quantropi/SDK_CICD_pipelines",
+    "workflow_name": "cicd_release_promote",
+    "workflow_id": 73625002,
+    "run_number": 146,
+    "head_sha": "9a43604622ff0bef020d3c02ac9b01c10fbd8d42",
+    "time": "2026-12-07T13:17:05Z",
+    "user": "quantropi-btank",
+    "branch": "release",
+    "status": "success",
+    "test_result": "",
+    "test_run_url": null,
+    "test_time": null,
+    "build_version": "4.0.0",
+    "package_version": null,
+    "isRelease": false,
+    "release_version": null,
+    "deploy_target": null,
+    "s3_urls": ""
   }
 ]
