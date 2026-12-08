@@ -1760,7 +1760,30 @@
     "user": "quantropi-btank",
     "branch": "master",
     "status": "success",
-    "test_result": "",
+    "test_result": "FAILED",
+    "test_run_url": "https://github.com/quantropi/sdk_qa/actions/runs/48157000554",
+    "test_time": "2026-12-08T20:43:24Z",
+    "build_version": "341",
+    "package_version": null,
+    "isRelease": false,
+    "release_version": null,
+    "deploy_target": null,
+    "s3_urls": "s3://qispace-sdk-artifacts/builds/libqeep/341"
+  },
+  {
+    "id": "48157000554",
+    "url": "https://github.com/quantropi/sdk_qa/actions/runs/48157000554",
+    "repo": "sdk_qa",
+    "repo_url": "https://github.com/quantropi/sdk_qa",
+    "workflow_name": "libqeep_qa_test",
+    "workflow_id": 71048646,
+    "run_number": 467,
+    "head_sha": "0167d8dd2b987df82393ae4d01826ec48acd65e5",
+    "time": "2026-12-08T20:43:24Z",
+    "user": "quantropi-devops-agent",
+    "branch": "master",
+    "status": "failure",
+    "test_result": "FAILED",
     "test_run_url": null,
     "test_time": null,
     "build_version": "341",
@@ -1768,6 +1791,6 @@
     "isRelease": false,
     "release_version": null,
     "deploy_target": null,
-    "s3_urls": "s3://qispace-sdk-artifacts/builds/libqeep/341"
+    "s3_urls": "s3://qispace-sdk-artifacts/builds/libqeep/341/test-467"
   }
 ]
