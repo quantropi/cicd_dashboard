@@ -1723,5 +1723,28 @@
     "release_version": null,
     "deploy_target": null,
     "s3_urls": "s3://qispace-sdk-artifacts/builds/ctr-drbg/14"
+  },
+  {
+    "id": "48138119108",
+    "url": "https://github.com/quantropi/MASQ-BN/actions/runs/48138119108",
+    "repo": "MASQ-BN",
+    "repo_url": "https://github.com/quantropi/MASQ-BN",
+    "workflow_name": "masq_bn_build_api",
+    "workflow_id": 67497867,
+    "run_number": 260,
+    "head_sha": "d3c1f53c677c76068c9476c9d2c18e24f18e3500",
+    "time": "2026-12-08T19:06:29Z",
+    "user": "quantropi-btank",
+    "branch": "master",
+    "status": "success",
+    "test_result": "",
+    "test_run_url": null,
+    "test_time": null,
+    "build_version": "260",
+    "package_version": null,
+    "isRelease": false,
+    "release_version": null,
+    "deploy_target": null,
+    "s3_urls": "s3://qispace-sdk-artifacts/builds/masq-bn/260"
   }
 ]
